@@ -6,7 +6,7 @@ This guide will help you install pyhfm and parse your first HFM data file.
 
 ### Requirements
 
-- Python 3.10 or higher
+- Python 3.11 or higher
 - Operating System: Windows, macOS, or Linux
 
 ### Install from PyPI

@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
+from datetime import UTC
 from datetime import datetime as dt
-from datetime import timezone
 from typing import TYPE_CHECKING, Any
 
 from pyhfm.constants import HFMType
@@ -136,7 +136,7 @@ class MetadataParser:
         try:
             # Parse datetime and immediately make it timezone-aware
             datetime = dt.strptime(line.strip(), self.config.date_format).replace(
-                tzinfo=timezone.utc
+                tzinfo=UTC
             )
             return datetime.isoformat()
         except ValueError:
