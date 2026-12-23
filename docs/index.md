@@ -1,4 +1,5 @@
 ---
+seo_title: "pyhfm: Read Heat Flow Meter (HFM) Data Files in Python"
 description: pyhfm is a Python package for reading and analyzing Heat Flow Meter (HFM) data files, extracting thermal conductivity and volumetric heat capacity measurements into PyArrow tables.
 ---
 

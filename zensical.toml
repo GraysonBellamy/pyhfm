@@ -29,6 +29,7 @@ extra_javascript = ["javascripts/extra.js"]
 # Theme
 # ----------------------------------------------------------------------------
 [project.theme]
+custom_dir = "overrides"
 language = "en"
 logo = "https://img.icons8.com/color/48/000000/heat.png"
 favicon = "https://img.icons8.com/color/32/000000/heat.png"
